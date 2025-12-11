@@ -22,6 +22,11 @@ TODO list:
 - [ ] Adaptive Sampling: fixing some bugs from numerical issues.
 - [ ] Deployment: will be on another repo.
 
+## Documentation
+
+- **[UI-TARS Explanation](docs/UI_TARS_EXPLANATION.md)** - Comprehensive analysis of ByteDance's UI-TARS GUI agent (arXiv:2509.02544) and implementation details
+- **[UI-TARS Summary](docs/UI_TARS_SUMMARY.md)** - Quick reference guide for UI-TARS capabilities and usage
+
 
 ## Installation
 
